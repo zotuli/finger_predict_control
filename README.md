@@ -1,0 +1,2 @@
+# finger_predict_control
+鱼眼相机下的三指欠驱动手机器人关节角度预测
